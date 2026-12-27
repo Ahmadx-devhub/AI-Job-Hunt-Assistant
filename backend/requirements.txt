@@ -1,0 +1,14 @@
+fastapi>=0.115,<1
+uvicorn>=0.30,<1
+python-multipart>=0.0.18,<1
+python-dotenv>=1,<2
+pypdf>=5,<7
+SQLAlchemy>=2.0,<3
+langgraph>=0.6,<2
+langchain-openai>=0.3,<2
+langchain-groq>=0.3,<2
+chromadb>=1.0,<2
+httpx[socks]>=0.27,<1
+pydantic>=2,<3
+langchain-core>=0.3,<2
+typing-extensions>=4.12,<5
